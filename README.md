@@ -2,7 +2,7 @@
 
 How to let people use AI, get value from it and stay in control. Written for any size of company, in plain language.
 
-AI is already in your company. Verizon's 2026 report found that [45% of employees use AI tools nobody approved](https://www.verizon.com/about/news/breach-industry-wide-dbir-finds), three times the year before. A ban pushes that use out of sight. A clear yes, with limits, brings it back.
+AI is probably already in your company. Verizon's 2026 report found that [regular AI use jumped from 15% to 45% of employees in one year](https://www.verizon.com/about/news/breach-industry-wide-dbir-finds), and it warns about tools nobody approved. A ban pushes that use out of sight. A clear yes, with limits, brings it back.
 
 | Step | Question | What you leave with |
 | --- | --- | --- |
