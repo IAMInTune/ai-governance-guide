@@ -1,4 +1,4 @@
-  # AI governance guide
+                  # AI governance guide
 
 How to let people use AI, get value from it and stay in control. Written for any size of company, in plain language.
 
@@ -160,6 +160,5 @@ Older laws still apply. Privacy, discrimination and consumer protection rules do
 - [Risk assessment case study](https://github.com/IAMInTune/risk-assessment-case-study), with AI risks in a sample register
 
 The levels, rules and timings are my own starting points. This is general guidance, not legal advice.
----
 
 Product and company names belong to their owners. This project isn't affiliated with or endorsed by them.
