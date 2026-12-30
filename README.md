@@ -1,4 +1,4 @@
-                  # AI governance guide
+# AI governance guide
 
 How to let people use AI, get value from it and stay in control. Written for any size of company, in plain language.
 
